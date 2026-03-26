@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil de Ximena Carolina Chumbirayco Pelayo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:wght@400;500;600;700&family=Parisienne&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #aa9beb;
+      --paper: #ffffff;
+      --ink: #26105d;
+      --muted: #4f4f95;
+      --line: #cfc7f6;
+      --accent: #b02da4;
+      --accent-soft: #5c5db4;
+      --chip: #ece8ff;
+      --shadow: 0 18px 50px rgba(38, 16, 93, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at top left, rgba(176, 45, 164, 0.35) 0, transparent 28%),
+        radial-gradient(circle at bottom right, rgba(92, 93, 180, 0.32) 0, transparent 30%),
+        linear-gradient(180deg, #aa9beb 0%, #4754a1 100%);
+    }
+
+    .wrap {
+      width: min(1100px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0 56px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.92);
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(6px);
+    }
+
+    .intro {
+      padding: 40px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 16px;
+      padding: 8px 12px;
+      border-radius: 999px;
+      background: var(--chip);
+      color: var(--accent);
+      font-family: "Cinzel", serif;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    h1,
+    h2 {
+      margin: 0;
+      font-weight: 700;
+      line-height: 1.05;
+    }
+
+    h1 {
+      font-family: "Parisienne", cursive;
+      font-size: clamp(2.4rem, 4vw, 4.7rem);
+      font-weight: 400;
+      line-height: 1.15;
+      max-width: 10ch;
+    }
+
+    .lead {
+      margin: 20px 0 24px;
+      font-size: 1.35rem;
+      font-weight: 500;
+      line-height: 1.8;
+      color: var(--muted);
+      max-width: 58ch;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .button,
+    .ghost {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-family: "Cinzel", serif;
+      font-weight: 700;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .button {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .ghost {
+      border: 1px solid var(--line);
+      color: var(--ink);
+      background: transparent;
+    }
+
+    .button:hover,
+    .ghost:hover {
+      transform: translateY(-2px);
+    }
+
+    .profile-panel {
+      padding: 28px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .avatar {
+      width: 100%;
+      max-width: 220px;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 28px;
+      border: 1px solid var(--line);
+      align-self: center;
+      background: #d8d0fb;
+    }
+
+    .meta {
+      display: grid;
+      gap: 14px;
+    }
+
+    .meta-item strong,
+    .stat strong {
+      display: block;
+      font-size: 0.82rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .meta-item span,
+    .stat span {
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .stat {
+      padding: 14px;
+      border-radius: 18px;
+      background: #f4f1ff;
+      border: 1px solid var(--line);
+    }
+
+    .section-grid {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .section {
+      padding: 28px;
+    }
+
+    h2 {
+      font-family: "Cinzel", serif;
+      font-size: 1.65rem;
+      margin-bottom: 16px;
+    }
+
+    p {
+      margin: 0;
+      font-size: 1.18rem;
+      line-height: 1.8;
+      color: var(--muted);
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+
+    .chip {
+      padding: 10px 14px;
+      border-radius: 999px;
+      background: var(--chip);
+      border: 1px solid var(--line);
+      color: var(--ink);
+      font-family: "Cinzel", serif;
+      font-size: 0.9rem;
+    }
+
+    .projects {
+      margin-top: 18px;
+      display: grid;
+      gap: 14px;
+    }
+
+    .project {
+      padding: 16px 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #f7f5ff;
+    }
+
+    .project h3 {
+      margin: 0 0 8px;
+      font-family: "Cinzel", serif;
+      font-size: 1.05rem;
+    }
+
+    .project p {
+      font-size: 0.97rem;
+    }
+
+    footer {
+      margin-top: 24px;
+      padding: 20px 6px 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+      text-align: center;
+    }
+
+    @media (max-width: 860px) {
+      .hero,
+      .section-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .intro,
+      .profile-panel,
+      .section {
+        padding: 24px;
+      }
+
+      .stats {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <section class="hero">
+      <article class="card intro">
+        <span class="eyebrow">Perfil personal</span>
+        <h1>Ximena Carolina Chumbirayco Pelayo</h1>
+        <p class="lead">
+          Estudio Diseno y Desarrollo de Software en Tecsup. Mi perfil en GitHub refleja una etapa de formacion enfocada en construir proyectos academicos y practicos en Kotlin, Python y JavaScript, con interes por programacion orientada a objetos, desarrollo web y aplicaciones moviles.
+        </p>
+        <div class="actions">
+          <a class="button" href="https://github.com/ximenacarolina0211" target="_blank" rel="noopener noreferrer">Ver GitHub</a>
+          <a class="ghost" href="#proyectos">Ver proyectos</a>
+        </div>
+      </article>
+
+      <aside class="card profile-panel">
+        <img
+          class="avatar"
+          src="https://avatars.githubusercontent.com/u/212073413?v=4"
+          alt="Avatar de GitHub de Ximena Carolina"
+        >
+
+        <div class="meta">
+          <div class="meta-item">
+            <strong>Usuario</strong>
+            <span>@ximenacarolina0211</span>
+          </div>
+          <div class="meta-item">
+            <strong>Enfoque actual</strong>
+            <span>POO, desarrollo web academico y practicas de software en entornos de aprendizaje.</span>
+          </div>
+        </div>
+
+        <div class="stats">
+          <div class="stat">
+            <strong>Repos publicos</strong>
+            <span>17</span>
+          </div>
+          <div class="stat">
+            <strong>Seguidores</strong>
+            <span>1</span>
+          </div>
+          <div class="stat">
+            <strong>Siguiendo</strong>
+            <span>1</span>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="section-grid">
+      <article class="card section">
+        <h2>Sobre mi</h2>
+        <p>
+          Me encuentro fortaleciendo mis bases tecnicas a traves de laboratorios, ejercicios de clase y repositorios enfocados en resolver problemas concretos. Mi GitHub muestra constancia en el trabajo con estructuras de programacion, logica orientada a objetos y desarrollo de interfaces y aplicaciones.
+        </p>
+      </article>
+
+      <article class="card section">
+        <h2>Tecnologias visibles en GitHub</h2>
+        <p>
+          En mis repositorios se observa trabajo principalmente con Kotlin, ademas de proyectos en Python y JavaScript.
+        </p>
+        <div class="chips">
+          <span class="chip">Kotlin</span>
+          <span class="chip">Python</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">POO</span>
+          <span class="chip">Desarrollo web</span>
+          <span class="chip">Aplicaciones moviles</span>
+        </div>
+      </article>
+    </section>
+
+    <section id="proyectos" class="card section" style="margin-top: 24px;">
+      <h2>Proyectos destacados</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Acuario-POO</h3>
+          <p>Proyecto en Kotlin orientado a objetos, enfocado en modelar entidades y comportamiento desde una base academica.</p>
+        </article>
+
+        <article class="project">
+          <h3>Biblioteca-POO</h3>
+          <p>Repositorio en Kotlin que refuerza conceptos de clases, estructura logica y organizacion de un sistema basado en objetos.</p>
+        </article>
+
+        <article class="project">
+          <h3>Tarea-Django</h3>
+          <p>Trabajo en Python que muestra practica con desarrollo web y construccion de soluciones desde un framework del lado del servidor.</p>
+        </article>
+
+        <article class="project">
+          <h3>lab11-Moviles y laboratorio-16</h3>
+          <p>Repositorios que reflejan continuidad en ejercicios de clase y avance progresivo en desarrollo de software y aplicaciones.</p>
+        </article>
+
+        <article class="project">
+          <h3>Laboratorio-01--Desarrollo-de-Aplicaciones-Web-Avanzada</h3>
+          <p>Proyecto reciente en JavaScript que sugiere interes por el desarrollo web avanzado y la practica con nuevas herramientas.</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      Perfil elaborado en HTML tomando como base la informacion visible del GitHub publico:
+      <a href="https://github.com/ximenacarolina0211" target="_blank" rel="noopener noreferrer">github.com/ximenacarolina0211</a>
+    </footer>
+  </main>
+</body>
+</html>
